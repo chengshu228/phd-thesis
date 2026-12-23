@@ -3,7 +3,7 @@
 **以太阳黑子、泉流量和地震预报为例**  
 中国科学院大学博士学位论文 · **程术** · 导师 **石耀霖院士**
 
-[直接阅读论文 PDF](thesis.pdf) · [中英文摘要](Tex/02_abstract.tex) · [LaTeX 主文件](thesis.tex) · [参考文献](ref.bib)
+[直接阅读论文 PDF](thesis.pdf) · [中英文摘要](Tex/02_abstract.tex) · [LaTeX 主文件](thesis.tex) · [参考文献](ref.bib) · [English guide](#english-guide) · [博士研究](https://chengshu228.github.io/projects/thesis/) · [Dissertation overview](https://chengshu228.github.io/en/projects/thesis/)
 
 本文用三个地球与空间科学案例讨论同一个问题：怎样从历史观测中提取有预测价值的时间结构？三个案例分别涉及周期变化、降雨后的滞后响应，以及少量大震事件的回溯检验。
 
@@ -24,3 +24,13 @@
 只读论文可直接打开 [thesis.pdf](thesis.pdf)。修改排版时，正文位于 [Tex](Tex/)，插图位于 [Img](Img/)，模板与样式位于 [Style](Style/)。
 
 [Windows 编译脚本](artratex.bat)默认选择 XeLaTeX，并调用 BibTeX。建议在工作副本中准备好支持中文的 TeX 环境、所需字体和宏包，再从项目根目录编译。仓库包含已有编译产物，请将自己的输出与原始 PDF 分开保存。
+
+## English guide
+
+Start with the [PDF](thesis.pdf) or the [bilingual abstract](Tex/02_abstract.tex). The three case studies connect to separate research repositories.
+
+- **Chapter 3** · [Sunspot activity](https://github.com/chengshu228/Sunspot_ANN) covers yearly and monthly forecasts and patterns across latitude bands.
+- **Chapter 4** · [Karst spring discharge](https://github.com/chengshu228/Spring_LSTM) compares input windows for one-month-ahead prediction.
+- **Chapter 5** · [Earthquake catalogues](https://github.com/chengshu228/Earthquake_LSTM) examines retrospective tests on historical events.
+
+For a local build, use a copy of the source tree with Chinese fonts and a TeX installation that includes XeLaTeX and BibTeX. Check [the build script](artratex.bat) and [document entry point](thesis.tex) before replacing any generated files. The archived PDF can be read without compiling.
